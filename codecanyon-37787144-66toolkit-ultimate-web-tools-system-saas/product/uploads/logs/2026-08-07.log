@@ -1,0 +1,129 @@
+[07-Aug-2026 18:56:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_object() on false in /var/www/html/app/models/Settings.php:33
+Stack trace:
+#0 /var/www/html/app/helpers/core.php(23): Altum\Models\Settings->get()
+#1 /var/www/html/app/core/Language.php(60): settings()
+#2 /var/www/html/app/core/App.php(38): Altum\Language::initialize()
+#3 /var/www/html/index.php(22): Altum\App->__construct()
+#4 {main}
+  thrown in /var/www/html/app/models/Settings.php on line 33
+[07-Aug-2026 18:56:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_object() on false in /var/www/html/app/models/Settings.php:33
+Stack trace:
+#0 /var/www/html/app/helpers/core.php(23): Altum\Models\Settings->get()
+#1 /var/www/html/app/core/Language.php(60): settings()
+#2 /var/www/html/app/core/App.php(38): Altum\Language::initialize()
+#3 /var/www/html/index.php(22): Altum\App->__construct()
+#4 {main}
+  thrown in /var/www/html/app/models/Settings.php on line 33
+[07-Aug-2026 18:56:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_object() on false in /var/www/html/app/models/Settings.php:33
+Stack trace:
+#0 /var/www/html/app/helpers/core.php(23): Altum\Models\Settings->get()
+#1 /var/www/html/app/core/Language.php(60): settings()
+#2 /var/www/html/app/core/App.php(38): Altum\Language::initialize()
+#3 /var/www/html/index.php(22): Altum\App->__construct()
+#4 {main}
+  thrown in /var/www/html/app/models/Settings.php on line 33
+[07-Aug-2026 18:57:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_object() on false in /var/www/html/app/models/Settings.php:33
+Stack trace:
+#0 /var/www/html/app/helpers/core.php(23): Altum\Models\Settings->get()
+#1 /var/www/html/app/core/Language.php(60): settings()
+#2 /var/www/html/app/core/App.php(38): Altum\Language::initialize()
+#3 /var/www/html/index.php(22): Altum\App->__construct()
+#4 {main}
+  thrown in /var/www/html/app/models/Settings.php on line 33
+[07-Aug-2026 18:57:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function fetch_object() on false in /var/www/html/app/models/Settings.php:33
+Stack trace:
+#0 /var/www/html/app/helpers/core.php(23): Altum\Models\Settings->get()
+#1 /var/www/html/app/core/Language.php(60): settings()
+#2 /var/www/html/app/core/App.php(38): Altum\Language::initialize()
+#3 /var/www/html/index.php(22): Altum\App->__construct()
+#4 {main}
+  thrown in /var/www/html/app/models/Settings.php on line 33
+[07-Aug-2026 19:03:15 UTC] PHP Fatal error:  Uncaught Exception: Unknown column 'twofa_secret' in 'SELECT' query: SELECT  user_id, email, name, status, password, token_code, twofa_secret, language FROM users WHERE  email = ?  LIMIT 1 in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(1884): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(779): Altum\Helpers\MysqliDb->_buildQuery(1)
+#2 /var/www/html/app/helpers/MysqliDb.php(814): Altum\Helpers\MysqliDb->get('users', 1, Array)
+#3 /var/www/html/app/controllers/Login.php(847): Altum\Helpers\MysqliDb->getOne('users', Array)
+#4 [internal function]: Altum\Controllers\Login->index()
+#5 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#6 /var/www/html/index.php(22): Altum\App->__construct()
+#7 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329
+[07-Aug-2026 19:04:22 UTC] PHP Fatal error:  Uncaught Exception: Unknown column 'latitude' in 'SET' query: UPDATE users SET `ip` = ?, `latitude` = ?, `longitude` = ?, `continent_code` = ?, `country` = ?, `city_name` = ?, `device_type` = ?, `os_name` = ?, `browser_name` = ?, `browser_language` = ?, `total_logins` = total_logins+1, `user_deletion_reminder` = ? WHERE  user_id = ?  in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(1884): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(1062): Altum\Helpers\MysqliDb->_buildQuery(NULL, Array)
+#2 /var/www/html/app/models/User.php(286): Altum\Helpers\MysqliDb->update('users', Array)
+#3 /var/www/html/app/controllers/Login.php(909): Altum\Models\User->login_aftermath_update(1)
+#4 [internal function]: Altum\Controllers\Login->index()
+#5 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#6 /var/www/html/index.php(22): Altum\App->__construct()
+#7 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329
+[07-Aug-2026 19:05:09 UTC] PHP Fatal error:  Uncaught Exception: Unknown column 'total_ratings' in 'SELECT' query:  SELECT SUM(`total_views`) AS views, SUM(`total_submissions`) AS submissions, SUM(`total_ratings`) AS ratings, IFNULL(SUM(`average_rating` * `total_ratings`) / NULLIF(SUM(`total_ratings`), 0), 0) AS average_rating FROM `tools_usage`  in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(586): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(630): Altum\Helpers\MysqliDb->rawQuery(' SELECT SUM(`to...', NULL)
+#2 /var/www/html/app/controllers/admin/AdminIndex.php(54): Altum\Helpers\MysqliDb->rawQueryOne('\n            SE...')
+#3 [internal function]: Altum\Controllers\AdminIndex->get_stats_ajax()
+#4 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#5 /var/www/html/index.php(22): Altum\App->__construct()
+#6 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329
+[07-Aug-2026 19:17:15 UTC] PHP Fatal error:  Uncaught Exception: Table 'app.users_logs' doesn't exist query: INSERT  INTO users_logs (`user_id`, `type`, `ip`, `device_type`, `os_name`, `country_code`, `datetime`)  VALUES (?, ?, ?, ?, ?, ?, ?) in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(1884): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(1814): Altum\Helpers\MysqliDb->_buildQuery(NULL, Array)
+#2 /var/www/html/app/helpers/MysqliDb.php(870): Altum\Helpers\MysqliDb->_buildInsert('users_logs', Array, 'INSERT')
+#3 /var/www/html/app/core/Logger.php(42): Altum\Helpers\MysqliDb->insert('users_logs', Array)
+#4 /var/www/html/app/controllers/Login.php(858): Altum\Logger::users(1, 'login.wrong_pas...')
+#5 [internal function]: Altum\Controllers\Login->index()
+#6 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#7 /var/www/html/index.php(22): Altum\App->__construct()
+#8 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329
+[07-Aug-2026 19:17:26 UTC] PHP Fatal error:  Uncaught Exception: Table 'app.users_logs' doesn't exist query: INSERT  INTO users_logs (`user_id`, `type`, `ip`, `device_type`, `os_name`, `country_code`, `datetime`)  VALUES (?, ?, ?, ?, ?, ?, ?) in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(1884): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(1814): Altum\Helpers\MysqliDb->_buildQuery(NULL, Array)
+#2 /var/www/html/app/helpers/MysqliDb.php(870): Altum\Helpers\MysqliDb->_buildInsert('users_logs', Array, 'INSERT')
+#3 /var/www/html/app/core/Logger.php(42): Altum\Helpers\MysqliDb->insert('users_logs', Array)
+#4 /var/www/html/app/controllers/Login.php(858): Altum\Logger::users(1, 'login.wrong_pas...')
+#5 [internal function]: Altum\Controllers\Login->index()
+#6 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#7 /var/www/html/index.php(22): Altum\App->__construct()
+#8 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329
+[07-Aug-2026 19:18:28 UTC] PHP Fatal error:  Uncaught Exception: Unknown column 'latitude' in 'SET' query: UPDATE users SET `ip` = ?, `latitude` = ?, `longitude` = ?, `continent_code` = ?, `country` = ?, `city_name` = ?, `device_type` = ?, `os_name` = ?, `browser_name` = ?, `browser_language` = ?, `total_logins` = total_logins+1, `user_deletion_reminder` = ? WHERE  user_id = ?  in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(1884): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(1062): Altum\Helpers\MysqliDb->_buildQuery(NULL, Array)
+#2 /var/www/html/app/models/User.php(286): Altum\Helpers\MysqliDb->update('users', Array)
+#3 /var/www/html/app/controllers/Login.php(909): Altum\Models\User->login_aftermath_update(1)
+#4 [internal function]: Altum\Controllers\Login->index()
+#5 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#6 /var/www/html/index.php(22): Altum\App->__construct()
+#7 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329
+[07-Aug-2026 19:21:02 UTC] PHP Fatal error:  Uncaught Exception: Unknown column 'total_amount_default_currency' in 'SELECT' query: SELECT  sum(`total_amount_default_currency`) AS retval FROM payments LIMIT 1 in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(1884): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(779): Altum\Helpers\MysqliDb->_buildQuery(1)
+#2 /var/www/html/app/helpers/MysqliDb.php(839): Altum\Helpers\MysqliDb->get('payments', 1, 'sum(`total_amou...')
+#3 /var/www/html/app/controllers/admin/AdminIndex.php(66): Altum\Helpers\MysqliDb->getValue('payments', 'sum(`total_amou...')
+#4 [internal function]: Altum\Controllers\AdminIndex->get_stats_ajax()
+#5 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#6 /var/www/html/index.php(22): Altum\App->__construct()
+#7 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329
+[07-Aug-2026 19:21:45 UTC] PHP Fatal error:  Uncaught Exception: Unknown column 'total_amount_default_currency' in 'SELECT' query: SELECT  sum(`total_amount_default_currency`) AS retval FROM payments LIMIT 1 in /var/www/html/app/helpers/MysqliDb.php:2329
+Stack trace:
+#0 /var/www/html/app/helpers/MysqliDb.php(1884): Altum\Helpers\MysqliDb->_prepareQuery()
+#1 /var/www/html/app/helpers/MysqliDb.php(779): Altum\Helpers\MysqliDb->_buildQuery(1)
+#2 /var/www/html/app/helpers/MysqliDb.php(839): Altum\Helpers\MysqliDb->get('payments', 1, 'sum(`total_amou...')
+#3 /var/www/html/app/controllers/admin/AdminIndex.php(66): Altum\Helpers\MysqliDb->getValue('payments', 'sum(`total_amou...')
+#4 [internal function]: Altum\Controllers\AdminIndex->get_stats_ajax()
+#5 /var/www/html/app/core/App.php(333): call_user_func_array(Array, Array)
+#6 /var/www/html/index.php(22): Altum\App->__construct()
+#7 {main}
+  thrown in /var/www/html/app/helpers/MysqliDb.php on line 2329

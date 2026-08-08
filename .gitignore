@@ -1,0 +1,16 @@
+*.url
+*.txt
+.env
+.DS_Store
+thumbs.db
+
+# Terraform binaries & state (Too large for GitHub > 100MB)
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# PHP Vendor Dependencies
+vendor/
+codecanyon-37787144-66toolkit-ultimate-web-tools-system-saas/product/vendor/
+
+  

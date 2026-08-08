@@ -1,0 +1,35 @@
+name: 🚀 66toolkit Enterprise DevOps CI/CD Pipeline
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Source Code
+      uses: actions/checkout@v4
+
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v3
+
+    - name: Validate Docker Compose Config
+      run: |
+        cd codecanyon-37787144-66toolkit-ultimate-web-tools-system-saas/product
+        docker compose config
+
+    - name: Validate Terraform HCL Format
+      run: |
+        cd terraform
+        terraform fmt -check
+        terraform init -backend=false
+        terraform validate
+
+    - name: Build Test Docker Images
+      run: |
+        cd codecanyon-37787144-66toolkit-ultimate-web-tools-system-saas/product
+        docker compose build
